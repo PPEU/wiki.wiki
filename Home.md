@@ -1,1 +1,5 @@
-Welcome to the wiki wiki!
+Our new wiki
+
+* [[Statutes]]
+* [[Projects]]
+* [[Board]]
