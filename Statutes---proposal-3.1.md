@@ -295,20 +295,23 @@ These extra delegates are distributed to the Ordinary Member with the highest el
 
 ### Art. 18- Election of the Board Members
 
-### Nominations
+**Nominations**
+
 (1) Each candidate must be nominated by an Ordinary Member.
 
 (2) All nominations must specify the particular post for which the candidate is being proposed (i.e. Chairperson, Vice-Chairperson, Treasurer or a further Board Member). Each Ordinary Member may nominate and support several candidates.
 
 (3) All nominations for elections held at ordinary meetings shall be done at least 2 weeks prior to the meeting at which the election takes place and be distributed to all members no less than 1 week before the meeting.
 
-### Elections
+**Elections**
+
 (4) All posts will be voted on separately, but if more than one person shall be elected for a certain position (e.g. two Vice-Chairpersons and the Board members without a special function), the election may be done in one round of voting.
 
 (5) The order of voting:
 Chairperson; Vice-Chairpersons; Treasurer; further Board Members
 
 **Election process**
+
 (6) Method of voting will be approval voting, meaning that each voter may vote once for each candidate. Only candidates who gains more than 50% of the votes cast can be elected.
 
 (7) The Council may decide on admission of new candidates, if a position could not be filled.
