@@ -28,23 +28,28 @@ Subject to the ratification of the member parties,
 agree to create an international non-profit association according to Belgian law and determine its statutes as follows:
 CONSTITUTION
 General Provisions
-Article 1 – Name
+
+### Article 1 – Name
 
 (1) The official name of the association shall be “European Pirate Party” and „European Pirates“, abbreviated “PPEU” or „PIRATES“. Both the full and the abbreviated names may be used indistinguishably.
 
 (2) A list of official translations of the association's name which may be used by the member parties is included in Annex A.
-Article 2 – Seat
+
+### Article 2 – Seat
 
 (1) The seat of the European Pirate Party is situated at 47A Rue Gerard, 1040 Etterbeek, Brussels, Belgium.
 
 (2) The Council may move the seat anywhere in Belgium by simple majority vote. To move it to any other location the Council has to decide unanimously.
-Article 3 - Language
+
+### Article 3 - Language
 
 (1) In the event of divergence or of doubt between these statutes in the original version in English and any version in another language, the English language version prevails.
 
 (2) English shall be the working language of the Association. Any initiatives and proposals can only be adopted, if they have been translated into English prior to the start of the decision-making-process on the level of the Association.
-Aims and Goals
-Article 4 – Principles
+
+## Aims and Goals
+
+### Article 4 – Principles
 
 (1) The Association shall pursue international aims in respect of the principles on which the European Union is based, namely principles of freedom, equality, solidarity, democracy, respect of Human Rights and Fundamental Freedoms, and respect for the Rule of Law.
 
@@ -59,7 +64,8 @@ Article 4 – Principles
 (6) All decisions concerning choices and attitudes of PPEU member parties or political organizations in their own countries remain strictly under the sovereignty of national parties.
 
 (7) The Association may carry out all operations and conduct all activities (including real estate transactions), both in Belgium and abroad, which directly or indirectly increase or promote its objectives under the condition that these activities adhere to the principles of this organisation stated in this article. The Association does not undertake industrial or commercial transactions and does not seek to procure a profit to its members.
-Article 5 - Objectives
+
+### Article 5 - Objectives
 
 (1) Purpose of the organisation is to represent the European Pirate movement towards the European institutions and to work in the interest of its members by, amongst other things:
 
@@ -69,8 +75,9 @@ Article 5 - Objectives
     d) Functioning as a link between European Pirate Parties and Pirate MEPs.
     e) Encouraging and support its members in organizing events focused on European topics.
 
-Members
-Article 6 – Membership
+## Members
+
+### Article 6 – Membership
 
 (1) The number of members is unlimited, but may not be less than five Ordinary Members. All Members, except for natural persons, shall be legal entities constituted according to the laws and customs of their country of origin. If a member does not possess legal personality according to the laws and customs of its country of origin, it must appoint a natural person to act in the name and on behalf of its organisation and its members as a common attorney-in-fact. In case of a change of representation, the Board of the association is immediately informed in writing.
 
@@ -79,7 +86,8 @@ Article 6 – Membership
 (3) In Annex B to these Statutes all the member parties and member organisations are listed. A register of all the members will be kept at the registered office of the Association. This register lists the surname, first name, place of residence, date and place of birth of members or, in the case of legal persons or de facto associations, the name, legal form, address of the registered office, identity of the representative and, where applicable, the registration number in accordance with existing legislation and/or regulations. The list shall be updated every year by recording membership changes by name in alphabetical order. Any member of the association may consult the list of members at the association’s registered office free of charge.
 
 (4) Within one month of announcement of the statutes, a list must be deposited with the registry of the civil court for the place where the association is established, recording the name, legal form, address of the registered office, identity of the representative and, where applicable, the registration number in accordance with existing legislation and/or regulations of all the Ordinary members of the association in alphabetical order. The list shall be updated every year by recording membership changes by name in alphabetical order.
-Article 7 – Ordinary Members
+
+### Article 7 – Ordinary Members
 
 (1) Eligible as Ordinary Members are all parties which
 
@@ -116,7 +124,7 @@ Article 7 – Ordinary Members
     h) to appoint delegates and propose candidates for the Board
     i) to have access to use of the Associations logo and other representational devices.
 
-Article 8 – Observer Members
+### Article 8 – Observer Members
 
 (1) Eligible as Observer Members are
 
@@ -169,12 +177,14 @@ Article 8 – Observer Members
     f) to have access to use of the Associations logo and other representational devices.
 
 (6) A party which is eligible to become an Ordinary Member may decide to apply only for the status of an Observer Member. It may at any time apply for Ordinary Member status, if it fulfils the necessary conditions. The procedure is detailed under Art. 10 (Procedure for admitting new Members) and needs to be repeated to change the membership status.
-Article 10 – Procedure for admitting new Members
+
+### Article 10 – Procedure for admitting new Members
 
 (1) To be eligible to become a Member of the Association, any aspiring party, organisation or individual needs to send an application to the Board of the Association to the address of the official seat. An email will suffice.
 
 (2) The membership is granted, if the Council decides on it with a two-third majority. The Council shall give reasons for accepting or rejecting applications. As soon as the decision of the Council is valid and the new member has paid its membership fee, it may exercise all its rights and is bound to all obligations of its membership.
-Article 11 – Change of name and mergers
+
+### Article 11 – Change of name and mergers
 
 (1) A Member that changes their name or merges with another political party/organisation must inform the Board.
 
@@ -183,7 +193,8 @@ Article 11 – Change of name and mergers
 (3) In case of confirmation of the continuity of the membership status; the member will be considered having accepted the Association's decisions applicable to the former member and will be responsible for all it’s obligations vis-à-vis the Association, including financial.
 
 (4) In case of non-confirmation, the Council shall give reasons for the decision and the new party/organisation may submit a new application for membership.
-Article 12 – Resignation, Exclusion, Suspension, Loss of Membership and Death / Dissolution / Bankruptcy
+
+### Article 12 – Resignation, Exclusion, Suspension, Loss of Membership and Death / Dissolution / Bankruptcy
 
 (1) Any member, whatever their identity, may at any time resign from the Association. The resignation must be notified to the Board by registered letter from a duly mandated person to the registered office of the Association. The resignation shall come into effect immediately or as otherwise specified in the letter of resignation, but the member resigning remains bound by all outstanding debts contracted with the Association until the end of the financial year in which the resignation came into effect.
 
@@ -207,7 +218,8 @@ Article 12 – Resignation, Exclusion, Suspension, Loss of Membership and Death 
 (9) They may not claim restitution or reimbursement of subscriptions paid or payments made.
 
 (10) They may not demand or claim a report, statement of accounts, sealing or inventory.
-Article 13 – Membership Fees
+
+### Article 13 – Membership Fees
 
 (1) A fee is requested of the Ordinate Member parties. The amount of which is set annually by the Council on proposal of the Board represented by the Treasurer. The Treasurer will meet up with all the Ordinary Member Parties' Treasurers to discuss the obligations of the member parties in regard to the annual fee in advance of the first Council meeting of the year. The Ordinary Member Parties have to hand out to the Treasurer a copy of their last annual account in advance of the meeting. If no agreement can be reached, the member parties will pay the same fee as last year. Membership Fees are fixed in Euro; they are payable without deduction of incurred costs.
 
@@ -224,9 +236,12 @@ Article 13 – Membership Fees
 (7) Members must pay their annual contribution between the first of January and the date of the annual Council meeting. On request of the concerned Ordinary Member party the Council may allow them under special circumstances with a 2/3-majority of the votes cast to delay their annual contribution for up to one year or relieve them of the payment or a part of it. The member party concerned may not vote on such a decision.
 
 (8) If a Member Party did not pay their due membership fee for two consecutive years until the first Council meeting of the second year, they are deemed to have left the Association by resignation automatically.
-Organs
+
+##Organs
+
 Council
-Article 14 - Composition and Powers of the Council
+
+### Article 14 - Composition and Powers of the Council
 
 (1) The Council is the highest decision making body of the Association.
 
@@ -259,7 +274,8 @@ Article 14 - Composition and Powers of the Council
 (9) Counter-proposals directly related to items on the agenda shall be published on the website containing the agenda and send by email to all Members preferably one week in advance of the meeting, but the meeting may also adopt proposals handed in until the voting by a simple majority vote of all the voting Ordinary members. If they have been handed in a week in advance of the meeting, they are automatically admitted.
 
 (10) Minutes of all Council meetings will be published on an appropriate website of the Association at the latest six weeks after a Council meeting. The minutes shall entail all decisions of the Council and the votes of each Ordinary member, the Pirate Group in the European Parliament and the Young Pirates of Europe (YPE).
-Article 15 - Allocation of Votes and Delegates
+
+### Article 15 - Allocation of Votes and Delegates
 
 (1) Each Ordinary Member has a minimum entitlement of one vote.
 
@@ -286,8 +302,10 @@ Article 15 - Allocation of Votes and Delegates
 (9) In addition to Ordinary Members, the Pirate Group in the European Parliament and the YPE have the right to four delegates each and to 2 votes each.
 
 (10) Any Ordinary member may also choose to use the lower result for the allocating of votes and delegates. Any Ordinary Member may also forgo additional or supplementary votes deliberately which will also lower their membership fee.
-Board
-Article 16 - Composition and Powers of the Board
+
+## Board
+
+### Article 16 - Composition and Powers of the Board
 
 (1) The Board consists of one Chairperson, two Vice-Chairpersons, one Treasurer, and up to five Board members.
 
@@ -308,7 +326,8 @@ Article 16 - Composition and Powers of the Board
 (9) For the purposes of certain actions and duties or everyday management functions, the Board may transfer its powers to one or more members of the Board or even another person, who may or may not be a member of the Association. The Board will have the faculty of special delegate. The powers of the said person(s) shall be defined precisely by the Board; the Board may at any time revoke these powers with immediate effect.
 
 (11) Any appointment, resignation or dismissal of a member of the Board must be deposited with the registry of the commercial court and published in the Annex to the Belgian State Gazette.
-Art. 17 - Election of the Board Members
+
+### Art. 17 - Election of the Board Members
 
 (1) Each candidate must be nominated by an Ordinary Member.
 
@@ -337,12 +356,14 @@ Art. 17 - Election of the Board Members
 (12) In case of resignation or dismissal of a member of the Board, an election to replace the member will take place at the following Ordinary Council meeting. The person elected will stay in office for the period coinciding with the end of term of all the other Board members.
 
 (13) The Board must be elected anew completely, if the number of the active Board members in office drops below four. The Council may decide with a simple majority of the votes cast that a Board member is inactive. The remaining active Board members have to issue an invitation to an Extraordinary Council meeting. If no active Board members are left, any Ordinary Member may issue an invitation to an Extraordinary Council meeting acting by at least one of their official delegates. The Extraordinary Council meeting shall only convene to elect a new Board. No other topics may be decided upon. Except for an appropriately shortened time between the invitation and the date of the Council meeting, all other rules regulating Ordinary Council meetings shall apply.
-Art. 18 - Chairperson and Vice-Chairpersons
+
+### Art. 18 - Chairperson and Vice-Chairpersons
 
 (1) The Chairperson represents the association to the public. The Chairperson shall ensure that the Board convenes on regular intervals.
 
-(2) The Vice-Chairpersons shall support the Chairperson in their tasks and fulfill the Chairperson's obligations and tasks in their absence, if the chairperson is hindered to fulfil their obligations and tasks or if the Board delegates a task or obligation to them.
-Art. 19 - Treasurer
+(2) The Vice-Chairpersons shall support the Chairperson in their tasks and fulfill the Chairperson's obligations and tasks in their absence, if the chairperson is hindered to fulfill their obligations and tasks or if the Board delegates a task or obligation to them.
+
+### Art. 19 - Treasurer
 
 (1) The main focus of this function is to supervise the budget and the accounts and to exercise financial control. All payments are made by the Treasurer or the person authorized to make payments.
 
@@ -355,13 +376,16 @@ Art. 19 - Treasurer
 (5) The Treasurer shall be responsible for accounting requirements and control of donations, as described in Articles 6 - 10 of Regulation (EC) No 2004/2003 and other relevant legislation.
 
 (6) The Treasurer is responsible for the grant application to the European Parliament and the implementation and execution of the financial rules.
-Art. 20 - Representation
+
+### Art. 20 - Representation
 
 (1) The Board represents the Association in all judicial and extra judicial acts. Represented by the Chairperson or the person substituting for them, it acts as plaintiff or defendant in all the judicial actions and decides whether or not to use recourse. The Board may appoint an attorney-in-fact, and is legally bound by acts of such a person within the limits of their power of attorney.
 
 (2) The Chairperson, the Vice-Chairperson, the Treasurer, and any person so appointed by the Board are individually authorised to legally represent the association and to sign contracts on behalf of the association.
-Finances
-Art. 21 – Financial Provisions
+
+## Finances
+
+### Art. 21 – Financial Provisions
 
 (1) The financial year of the Association shall run from 1 January to 31 December of the same year.
 
@@ -374,12 +398,14 @@ Art. 21 – Financial Provisions
 (6) A surplus shall be added to the assets of the Association and may not under any circumstances be paid to the members as a dividend or in any other way.
 
 (7) The Board shall ensure that the annual accounts and the other documents referred to in the Law on Not-for-profit Associations are deposited within thirty (30) days of approval at the Registry of the Court of First Instance or, if the law so requires, the National Bank of Belgium.
-Art. 22 – Reimbursement
+
+### Art. 22 – Reimbursement
 
 (1) The Council may decide to grant reimbursement of costs in relation with offices and functions fulfilled for the Association, if the financial situation of the Association allows. This decision will be made at the annual Council meeting together with the adoption of the budget for the next year.
 
 (2) The Association will only reimburse the travel costs or accommodation costs or other costs relating to each meeting under presentation of original receipts and tickets. The original tickets/receipts for any event, including the Council meetings, must be send to the PPEU office before the last day of February of the year after the event. After that date, no reimbursement may be requested.
-Art. 23 – Audit
+
+### Art. 23 – Audit
 
 (1) If, pursuant to the provisions applicable to it, the Association is so required, auditing of the financial condition, annual accounts and their regularity from the point of view of the Law on Not-for-profit Associations and the status of transactions to be reflected in the annual accounts shall be entrusted to one or more auditors appointed by the Council from among the members of the Belgian Institute of Company Auditors (Institut des Réviseurs d'Entreprises/Instituut der bedrijfsrevisoren).
 
@@ -389,25 +415,29 @@ Art. 23 – Audit
 
 (4) The accounts of the Association are to be audited annually or as often as the law necessitates.
 Change of Statutes and the Pirate Manifesto and Decision-making-Process
-Article 24 - Decision-making-Process
+
+### Article 24 - Decision-making-Process
 
 (1) If not otherwise specified in these Statutes, all decisions taken by the Council or the Board will be decided by a simple majority of the votes cast.
 
 (2) All votes will be public and published in the minutes of a meeting, including those for elections. They shall be done in writing, if appropriate. Votes done in writing are usually appropriate for the election of members of the Board. To fulfil the requirement of a written vote, an email or chat protocol will be enough. Abstentions will not be taken into account.
-Article 25 – Change of Statutes
+
+### Article 25 – Change of Statutes
 
 (1) Proposals must be presented in writing by any means (electronic, paper or otherwise) to the Board which will transmit them to the Members of the Council for deliberation at least four weeks prior to the meeting at which the Council will deliberate and decide on those proposals. The proposed amendments to the Articles of Association must be attached to the notice calling the meeting of the Council. A reference to a website displaying the proposed changes of the Statutes would also be sufficient.
 
 (2) Decisions regarding amendments to the Statutes can only be taken if there is an attendance quota of two-thirds of the members entitled to vote present or represented and shall be taken with a double majority of two-thirds of the votes cast by two-thirds of the Ordinary Members taking part in the voting, except for decisions on the Principles (Art. 4) and Objectives (Art. 5) where consent of all the Ordinary Council Members is necessary.
 
 (3) Any decision amending the Statutes shall be submitted to the Belgian Minister of Justice and published in the Annexes to the Belgian Official Gazette.
-Art. 26 – Change of the Pirate Manifesto
+
+### Art. 26 – Change of the Pirate Manifesto
 
 (1) The Pirate Manifesto combines the identified common policies of the member parties in a document representing the common policies of the Association and is an integral part of these Statutes.
 
 (2) Any changes to the Pirate Manifesto will be following the same procedure as those to the Statutes.
 Duration and Dissolution
-Article 27 – Duration and Dissolution
+
+### Article 27 – Duration and Dissolution
 
 (1) The Association shall be set up for an unlimited period of time.
 
@@ -428,8 +458,10 @@ Article 27 – Duration and Dissolution
     c) the destination to be given to the net assets of the Association. The net assets of the Association will have to be allocated to a non-profit purpose. They may be divided among the member parties according to their financial contributions.
 
 (7) All such decisions have to be duly filed at the clerk’s office of the competent Commercial Court and published in the Annexes of the Belgian Official Gazette in line with the applicable legislation.
-Transitional Provisions
-Art. 28 – Entry into Force
+
+## Transitional Provisions
+
+### Art. 28 – Entry into Force
 
 (1) When and if at least 5 European Pirate Parties who are eligible to become Ordinary Members have signed and ratified these Statutes the Members of the European Parlament representing the Swedish Pirate Party shall call for a founding Council meeting of the association, to be held in Brussels at which time these statutes shall enter into force.
 
@@ -450,7 +482,7 @@ Art. 28 – Entry into Force
     a) by email to the Members of the European Parlament representing the Swedish Pirate Party
     b) by sending a letter to the official seat of the Association according to these Statutes.
 
-Art. 29 – Transitional Clause
+### Art. 29 – Transitional Clause
 
 (1) Within 6 months from the day when the PPEU is recognised by the EU as a Political Party at the EU level an extraordinary convention shall convene to revise all statutes and in particular to decide on new paragraphes regulating
 
