@@ -1,4 +1,4 @@
-Current Statutes - adopted at founding conference in Brussels, March 2014
+_Current Statutes - adopted at founding conference in Brussels, March 2014_
 
 STATUSES
 PREAMBLE
@@ -27,7 +27,8 @@ Subject to the ratification of the member parties,
 
 agree to create an international non-profit association according to Belgian law and determine its statutes as follows:
 CONSTITUTION
-General Provisions
+
+## General Provisions
 
 ### Article 1 – Name
 
@@ -239,7 +240,7 @@ General Provisions
 
 ##Organs
 
-Council
+### Council
 
 ### Article 14 - Composition and Powers of the Council
 
@@ -492,15 +493,19 @@ Duration and Dissolution
 (2) At the convention Ordinary Members will have the right to send delegates with voting rights according to the current statutes regulating voting rights in the Council.
 
 (3) If no agreement on a change can be reached, the current regulation in the statutes will continue to apply.
+
 ANNEXES
+
 Annex A - List of Official Translations of the Association's Name
 
 Translations
+
 Annex B - List of Ordinary and Observer Members
 
 The list of members should be deposited at the association's office.
 
 Members
+
 Annex C - Pirate Manifesto
 
 The PPEU Manifesto
