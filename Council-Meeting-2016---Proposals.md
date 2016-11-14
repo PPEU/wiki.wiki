@@ -18,7 +18,7 @@
 
 **Full text**: Council of European Pirate Party adopts new statues of PPEU in following form
 
-[Statues proposal 3.1](https://github.com/PPEU/wiki/wiki/Statutes-proposal-3.1)
+[Statues proposal 3.1](https://github.com/PPEU/wiki/wiki/Statutes---proposal-3.1)
 
 
 
