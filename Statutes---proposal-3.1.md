@@ -178,7 +178,7 @@ agree to create an international non-profit association according to Luxembourgi
 (11) Resigning, deceased/dissolved/bankrupt or excluded members and their successors or rightful claimants shall have no entitlement to the assets of the Association. They may not claim restitution or reimbursement of subscriptions paid or payments made. They may not demand or claim a report, statement of accounts, sealing or inventory.
 
 ### Article 14 – Membership Fees
-(1) An annual fee is requested of the Ordinary Members.There is no fee for Observer Members. All members may further contribute by giving donations to the Association.
+(1) An annual fee is requested of the Ordinary Members. There is no fee for Observer Members. All members may further contribute by giving donations to the Association.
 
 **Amount**
 
@@ -188,11 +188,14 @@ agree to create an international non-profit association according to Luxembourgi
 
 **Payment**
 
-(6) Members shall pay their annual membership fee no later than the 1st of February.  . Membership Fees are fixed in Euro; they are payable without deduction of incurred costs.
+(6) Members shall pay their annual membership fee no later than the 1st of February. Membership Fees are fixed in Euro; they are payable without deduction of incurred costs.
 
 (7) Member parties who do not meet their financial commitments are automatically suspended, until they have payed off their arrears. A list outlining the current Membership Fees’ situation will be distributed at each Council meeting by the board.
+
 (8) On request of the concerned Ordinary Member party the Council may allow them under special circumstances with a 2/3-majority of the votes cast to delay their annual fee for up to one year or relieve them of the payment or a part of it. The member party concerned may not vote on such a decision.
+
 (9) If a Member Party did not pay their due membership fee for two consecutive years, they are deemed to have left the Association by resignation automatically.
+
 (10) the sum of the annual membership fee, as specified in art. 2, 8° in the Luxembourgish law of the 21st April 1928, cannot be higher than 30.000 EUR.
 
 ## Organs
@@ -251,7 +254,7 @@ These extra delegates are distributed to the Ordinary Member with the highest el
 
 (6) The highest result reached in the last National or European elections is used for calculating the number of delegates.
 
-(7) Any Ordinary Member may relinquish additional and extra delegates deliberately by informing the board of this decision prior to the council meeting. Relinquished delegates should not be counted when calculating membership fees..
+(7) Any Ordinary Member may relinquish additional and extra delegates deliberately by informing the board of this decision prior to the council meeting. Relinquished delegates should not be counted when calculating membership fees.
 
 (8) In addition to Ordinary Members, the Pirate Group in the European Parliament and the  European Pirate Youth Organisation have the right to 2 delegates with voting rights each.
 
