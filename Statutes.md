@@ -27,7 +27,7 @@ Subject to the ratification of the member parties,
 
 agree to create an international non-profit association according to Belgian law and determine its statutes as follows:
 
-#CONSTITUTION
+# CONSTITUTION
 
 ## General Provisions
 
